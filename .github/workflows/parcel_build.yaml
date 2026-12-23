@@ -31,13 +31,6 @@ jobs:
         with:
           node-version: 18.x
 
-      - name: Cache dependencies
-        uses: actions/cache@v2
-        with:
-          path: ~/.npm
-          key: npm-${{ hashFiles('package-lock.json') }}
-          restore-keys: npm-
-
       - name: CI
         run: |
           npm install
